@@ -1,0 +1,1462 @@
+@font-face {
+    font-family: 'Avenir Next Cyr';
+    src: url(./assets/font/avenir-next-cyr-medium.woff) format('woff'),
+        url(./assets/fonts/Avenir\ Next\ Cyr\ Medium.ttf) format('woff2');
+    font-weight: 700;
+    font-style: bold;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Avenir Next Cyr';
+    src: url(./assets/font/avenir-next-cyr-demi.woff) format('woff'),
+        url(./assets/fonts/Avenir\ Next\ Cyr\ Medium.ttf) format('woff2');
+    font-weight: 700;
+    font-style: "demi";
+    font-display: swap;
+}
+
+
+
+@font-face {
+    font-family: 'Avenir Next Cyr';
+    src: url(./assets/font/avenir-next-cyr-bold.woff) format('woff'),
+        url(./assets/fonts/avenir-next-cyr-bold.ttf) format('woff2');
+
+    font-weight: 750;
+    font-style: bold;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+
+}
+
+html {
+    background-color: rgba(65, 65, 65, 1);
+    width: 100%;
+    padding: 5rem 5rem;
+
+
+    font-size: calc(100vw / (1500 / 10));
+
+
+}
+
+body {
+    background-color: rgba(26, 26, 26, 1);
+    border-radius: 5rem;
+    width: 100%;
+
+}
+
+header {
+    width: 100%;
+    padding: 3.8rem 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo_Al {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+}
+
+.logo_Al>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 750;
+    font-style: Bold;
+    font-size: 3.6rem;
+    color: rgba(242, 236, 231, 1);
+    line-height: 44px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+}
+
+.logo_Al>span {
+    font-family: Avenir Next Cyr;
+    font-weight: 750;
+    font-style: Bold;
+    font-size: 3.6rem;
+    color: rgba(221, 255, 83, 1);
+    line-height: 4.4rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+
+}
+
+.navigator_Al {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+}
+
+.navigator_Al>a {
+    text-decoration: none;
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 2rem;
+    color: white;
+    line-height: 2.8rem;
+    letter-spacing: 0.1rem;
+    vertical-align: middle;
+    text-transform: uppercase;
+
+}
+
+.navigator_Al>a:nth-of-type(1) {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 2rem;
+    color: rgba(221, 255, 83, 1);
+    line-height: 2.8rem;
+    letter-spacing: 0.1rem;
+    vertical-align: middle;
+    text-transform: uppercase;
+
+}
+
+.buttons_Al>.al_button {
+    padding: 0.6rem 1.6rem;
+    border-radius: 5rem;
+    background-color: rgba(221, 255, 83, 1);
+    border: none;
+    font-family: Avenir Next Cyr;
+    font-weight: 750;
+    font-style: bold;
+    font-size: 2rem;
+    color: rgba(26, 26, 26, 1);
+    line-height: 3.2rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+
+}
+.buttons_Al>.burger{
+    display: none;
+}
+
+@media only screen and (max-width: 320px) {
+    html {
+    width: 32rem;
+   padding: 0rem;
+    font-size: calc(100vw / (320 / 10));
+
+
+}
+body{
+    width: 32rem;
+    padding: 0rem;
+    border-radius: 0rem;
+    background-color: black;
+}
+header{
+    width: 32rem;
+    padding: 1rem;
+    background-color: black;
+}
+.navigator_Al{
+    display: none;
+}
+.buttons_Al>.al_button{
+    display: none;
+}
+.buttons_Al>.burger{
+    display: flex;
+}
+.logo_Al>p{
+    font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 1.8rem;
+color: white;
+line-height: 2.2rem;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+
+}
+.logo_Al>span{
+    font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 1.8rem;
+color: #DDFF53;
+line-height: 2.2rem;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+}
+.burger{
+    border: none;
+    background-color: transparent;
+}
+.burger>img{
+    width: 2.8rem;
+    height: 2.8rem;
+}
+}
+
+
+
+
+
+
+
+main {
+    width: 100%;
+    padding: 2rem;
+    flex-direction: column;
+}
+
+.names {
+    width: 100%;
+    border-radius: 2rem;
+    background-color: white;
+    height: 440vh;
+    background-image: url(./assets/img/png/background.png);
+
+    background-size: 100%;
+    background-repeat: no-repeat;
+
+
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    padding: 4rem;
+}
+
+.names>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 750;
+    font-style: Bold;
+    font-size: 12.8rem;
+    color: black;
+    line-height: 100%;
+    letter-spacing: 0.01rem;
+    text-transform: uppercase;
+    width: 116.3rem;
+
+}
+
+.nameCont {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    margin-top: 3.9rem;
+
+}
+
+.nameCont>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 2.4rem;
+    color: black;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-transform: uppercase;
+    width: 40.8rem;
+
+}
+
+.nameCont>img {
+    width: 100rem;
+    height: 25rem;
+    position: absolute;
+    right: 15rem;
+    bottom: 0rem;
+}
+
+.Vozmojnost {
+    width: 125rem;
+    height: 53.2rem;
+    padding: 8rem 1rem 0rem;
+    background-color: #1A1A1A;
+    border-radius: 5rem;
+    margin-top: 8.5rem;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.left_vozmojnost>img {
+    width: 38rem;
+    height: 42rem;
+
+}
+
+.right_vozmojnost>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 4rem;
+    color: #F2ECE7;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-transform: uppercase;
+
+}
+
+.right_vozmojnost>p>span {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 3.2rem;
+    color: #DDFF53;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-transform: uppercase;
+
+}
+
+.right_vozmojnost {
+    width: 86.7rem;
+}
+
+.Vozmojnost>img {
+    width: 13.32rem;
+    height: 12rem;
+    position: absolute;
+    bottom: 0.5rem;
+    top: 75rem;
+    border-top-left-radius: 5rem;
+    border-bottom-left-radius: 5rem;
+}
+
+
+@media only screen and (max-width: 320px) {
+ main{
+    width: 32rem;
+    padding: 0.5rem;
+    padding-right: 2rem;
+    border-radius: 2rem;
+
+ }
+ .names{
+    width: 30rem;
+    height: 200rem;
+    padding: 0.5rem;
+ }
+ .names>p{
+    font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 3.2rem;
+color: #1A1A1A;
+line-height: 3.6rem;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+width: 26.5rem;
+
+ }
+ .nameCont{
+    width: 32rem;
+    margin-top: 1rem;
+
+
+ }
+ .nameCont>p{
+    font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.2rem;
+color: black;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+width: 28rem;
+margin-top: 8rem;
+
+ }
+ .nameCont>img{
+    position: absolute;
+    top: 12rem;
+    width: 30.3rem;
+    height: 8.4rem;
+    left: 0rem;
+ }
+ .Vozmojnost{
+    width: 29rem;
+    height:54.2rem ;
+    padding: 1rem;
+    border-radius: 2rem;
+    margin-top: 3rem;
+    border-top-left-radius: 4rem;
+ }
+ .Vozmojnost>img{
+    position: absolute;
+    width: 9rem;
+    height: 6.3rem;
+    top: 30.1rem;
+    left: 1rem;
+ }
+ .left_vozmojnost>img{
+    width: 12.2rem;
+    position: absolute;
+    top: 24rem;
+    left: 18rem;
+    height: 12.2rem;
+    transform: scaleX(-1);
+ }
+ .right_vozmojnost>p{
+font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 2rem;
+color: white;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+
+
+ }
+.right_vozmojnost>p:nth-of-type(2){
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+
+ .right_vozmojnost>p>span{
+    font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 2rem;
+color: #DDFF53;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+ }
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+.shkolnik {
+    width: 64.8rem;
+    height: 42rem;
+    background-image: url(./assets/img/svg/Vector\ \(1\).svg);
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 140rem;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    padding-top: 10rem;
+}
+
+.shkolnik>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 4rem;
+    color: black;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    text-transform: uppercase;
+    width: 49rem;
+
+}
+
+.shkolnik>p>span {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 4rem;
+    color: #DDFF53;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+
+.shkolnik>img {
+    width: 31rem;
+    height: 15rem;
+    position: absolute;
+    top: -4rem;
+    right: 37rem;
+}
+
+.zadaniya>img {
+    width: 44rem;
+    height: 45rem;
+    position: absolute;
+    left: 96rem;
+}
+
+.vector1 {
+    width: 12rem;
+    height: 12rem;
+    background-image: url(./assets/img/png/Vector1.png);
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 179.6rem;
+    left: 68rem;
+}
+
+.vector1>img {
+    width: 5rem;
+    height: 6rem;
+}
+
+.student {
+    width: 66.8rem;
+    height: 38rem;
+    background-image: url(./assets/img/png/student.png);
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 190rem;
+    left: 70rem;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    padding-top: 10rem;
+}
+
+.student>img {
+    width: 31rem;
+    height: 15rem;
+    position: absolute;
+    top: -5rem;
+    left: 42rem;
+}
+
+.student>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 4rem;
+    color: black;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+
+.student>p>span {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 4rem;
+    color: #DDFF53;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    text-transform: uppercase;
+    width: 43.7rem;
+}
+
+.Scribbles>img {
+    width: 17rem;
+    height: 17rem;
+    position: absolute;
+    top: 200rem;
+    right: 100rem;
+}
+
+.itog {
+    width: 49.8rem;
+    height: 55rem;
+    background-image: url(./assets/img/svg/itog.svg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 230rem;
+
+}
+
+.itog>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 4rem;
+    color: black;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+
+.itog>p>span {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 4rem;
+    color: #DDFF53;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.itog>img {
+    position: absolute;
+    top: 2rem;
+    left: 40rem;
+    width: 9.7rem;
+    height: 9.7rem;
+}
+
+.itog>span {
+    position: absolute;
+    font-size: 10rem;
+    left: 35rem;
+    top: 40rem;
+}
+
+.activen {
+    width: 80.4rem;
+    height: 50.4rem;
+    background-image: url(./assets/img/svg/3.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    top: 290rem;
+    left: 60rem;
+    background-size: 100% 1005 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.activen>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 3rem;
+    color: black;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    text-transform: uppercase;
+    width: 50rem;
+
+}
+
+.activen>p>span {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 3rem;
+    color: #DDFF53;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.activen>img {
+    position: absolute;
+    top: -2rem;
+    left: 60rem;
+}
+
+.activen>.layer1 {
+    width: 14rem;
+    height: 14rem;
+    position: absolute;
+    top: -50rem;
+    left: 30rem;
+}
+
+.activen>.layer2 {
+    width: 14rem;
+    height: 14rem;
+    position: absolute;
+    top: 10rem;
+    left: -30rem;
+}
+
+.anketa_Name {
+    width: 100%;
+    padding: 0rem 9.6rem;
+}
+
+
+
+@media only screen and (max-width: 320px) {
+
+    .zadaniya>img{
+        width: 14.4rem;
+        height: 19.5rem;
+        position: absolute;
+        top: 85rem;
+        left: 1rem;
+    transform: scaleX(-1);
+    }
+    .shkolnik>img{
+        top: -1rem;
+        position: absolute;
+        left:0.5rem;
+        width: 14rem;
+        height: 4rem;
+    }
+    .shkolnik{
+        width: 23.1rem;
+        height: 15.3rem;
+        position: absolute;
+        top: 102rem;
+        left: 4rem;
+        padding-top: 2rem;
+         background-image: url(./assets/img/svg/Vector\ \(1\).svg);
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    }
+    .shkolnik>p{
+        font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.6rem;
+color: black;
+line-height: 140%;
+letter-spacing: 0.01rem;
+width: 20.7rem;
+text-align: center;
+text-transform: uppercase;
+
+
+    }
+    .shkolnik>p>span{
+           font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.6rem;
+color: #DDFF53;
+line-height: 140%;
+letter-spacing: 0.01rem;
+width: 20.7rem;
+text-align: center;
+text-transform: uppercase;
+    }
+    .vector1>img{
+        width: 3rem;
+        height: 3rem;
+        position: absolute;
+        top:1rem ;
+        left: 0.8rem;
+
+    }
+
+    
+    .vector1{
+         width: 6rem;
+        height: 6rem;
+        position: absolute;
+        top:115rem ;
+        left: 2rem;
+    }
+    .student{
+        width: 23.1rem;
+        height: 13.3rem;
+        position: absolute;
+        top: 120.1rem;
+        left: 3.5rem;
+        padding-top: 4rem;
+    }
+    .student>p{
+        font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.6rem;
+color: black;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-align: center;
+text-transform: uppercase;
+width: 16.1rem;
+
+    }
+    .student>p>span{
+        font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.6rem;
+color: #DDFF53;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-align: center;
+text-transform: uppercase;
+
+    }
+    .student>img{
+       width: 12rem;
+       height: 7.3rem;
+       position: absolute;
+       top: -1rem;
+       left: 15rem;
+
+    }
+    .Scribbles>img{
+        position: absolute;
+        top: 137rem;
+        width: 6rem;
+        height: 6rem;
+          right: 23rem;
+    }
+    .itog{
+        width: 23rem;
+        height: 25.6rem;
+        position: absolute;
+        top: 140rem;
+        left: 4.8rem;
+    }
+     .itog>p{
+           font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.6rem;
+color: black;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-align: center;
+text-transform: uppercase;
+width: 17.8rem;
+     }
+     .itog>p>span{
+           font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.6rem;
+color: #DDFF53;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-align: center;
+text-transform: uppercase;
+
+     }
+     .itog>img{
+        width: 6rem;
+        height: 6rem;
+        left: 14.8rem;
+        top: -1rem;
+     }
+     .itog>span{
+        font-size: 5rem;
+        left: 16rem;
+        top: 18rem;
+        position: absolute;
+     }
+     .activen>.layer1{
+        width: 6rem;
+        height: 6rem;
+        left: -40rem;
+        right: 0rem;
+        top: -122rem;
+     
+        
+     }
+     .activen{
+        background-image: url(./assets/img/svg/activen.svg);
+       background-size: 100%;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 25rem;
+        height: 24rem;
+        position: absolute;
+        top: 170rem;
+        left: 4rem;
+      
+       
+     }
+      .activen>p{
+        font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.6rem;
+color: black;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-align: center;
+text-transform: uppercase;
+width: 24rem;
+
+      }
+       .activen>p>span{
+        font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.6rem;
+color: #DDFF53;
+line-height: 140%;
+letter-spacing: 0.01rem;
+text-align: center;
+text-transform: uppercase;
+
+      }
+      .activen>img{
+       position: absolute;
+       left: 1rem;
+       width: 6rem;
+       height: 6rem;
+       top: 2rem;
+      }
+
+}
+
+
+
+
+
+
+
+
+
+.Anketa_name_con {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 1rem;
+}
+
+.Anketa_name_con>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 750;
+    font-style: Bold;
+    font-size: 12.8rem;
+    color: white;
+    line-height: 100%;
+    letter-spacing: 0.01rem;
+    text-transform: uppercase;
+
+}
+
+.Anketa_name_con>span {
+    font-family: Avenir Next Cyr;
+    font-weight: 750;
+    font-style: Bold;
+    font-size: 12.8rem;
+    color: #DDFF53;
+    line-height: 100%;
+    letter-spacing: 0.01rem;
+    text-transform: uppercase;
+}
+
+section {
+    width: 100%;
+    padding: 8rem 4rem;
+}
+
+.secation_container {
+    width: 95%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+
+}
+
+.left_side {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: 8rem;
+}
+
+.hello>p {
+    font-family: Avenir Next Cyr;
+    font-weight: 700;
+    font-style: Demi;
+    font-size: 2.4rem;
+    color: #F2ECE799;
+    line-height: 140%;
+    letter-spacing: 0.01rem;
+    text-transform: uppercase;
+    width: 61.3rem;
+
+}
+
+.right_side>img {
+    position: absolute;
+    left: 55rem;
+    top: 366rem;
+}
+
+.registration {
+    width: 62rem;
+    height: 60rem;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.registration>input {
+    width: 62rem;
+    height: 6.2rem;
+    background-color: white;
+    border: none;
+    outline: none;
+    border-radius: 10rem;
+    text-indent: 1.5rem;
+
+
+    font-family: Avenir Next Cyr;
+    font-weight: 450;
+    font-style: Medium;
+    font-size: 2rem;
+    color: #1A1A1A99;
+    line-height: 2.2rem;
+    letter-spacing: 0.01rem;
+    cursor: pointer;
+
+}
+.fayl{
+    width: 62rem;
+    height: 19.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: white;
+    border-radius:3rem ;
+}
+.fayl>p{
+    font-family: Avenir Next Cyr;
+font-weight: 450;
+font-style: Medium;
+font-size: 2rem;
+color: #1A1A1A99;
+line-height: 2.2rem;
+letter-spacing: 0.01rem;
+
+}
+.registration>button{
+    padding: 2rem 3.6rem;
+    border-radius: 10rem;
+    border: none;
+    background-color:#F2ECE733 ;
+    font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 2.4rem;
+color: #F2ECE733;
+line-height: 100%;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+margin-left: 20rem;
+
+}
+.downloand{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8rem;
+    padding: 6rem 4rem;
+}
+
+
+@media only screen and (max-width: 320px) {
+    .anketa_Name{
+        margin-top: 3rem;
+        width: 32rem;
+        padding: 0rem;
+    }
+    .Anketa_name_con{
+        width: 32rem;
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+    }
+    .Anketa_name_con>p{
+        font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 4.8rem;
+color: white;
+line-height: 5.2rem;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+
+    }
+     .Anketa_name_con>span{
+        font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 4.8rem;
+color: #DDFF53;
+line-height: 5.2rem;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+
+    }
+    section{
+        width: 32rem;
+        padding: 0.4rem;
+    }
+    .secation_container{
+        width: 32rem;
+        padding: rem;
+    }
+    .hello>p{
+font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.2rem;
+color: #F2ECE799;
+line-height: 140%;
+letter-spacing: 0.01rem;
+width: 30rem;
+text-transform: uppercase;
+
+    }
+    .registration{
+        width: 30rem;
+        gap: 1rem;
+        padding: 0rem;
+    }
+     .registration>input{
+        width: 30rem;
+        height:4.2rem ;
+        border-radius: 5rem;
+        text-indent: 1rem;
+        font-family: Avenir Next Cyr;
+font-weight: 450;
+font-style: Medium;
+font-size: 1.4rem;
+color: #1A1A1A99;
+line-height: 2.2rem;
+letter-spacing: 0.01rem;
+
+     }
+     .fayl{
+        width: 30rem;
+        height: 13rem;
+        border-radius: 3rem;
+        display: flex;
+    flex-direction: column;
+        gap: 1rem;
+     }
+     .fayl>p{
+        font-family: Avenir Next Cyr;
+font-weight: 450;
+font-style: Medium;
+font-size: 1,2rem;
+color: #1A1A1A99;
+line-height: 1.6rem;
+letter-spacing: 0.01rem;
+text-decoration: underline;
+text-decoration-style: solid;
+text-decoration-thickness: 0%;
+text-decoration-skip-ink: auto;
+
+     }
+ .fayl>img{
+    width: 4rem;
+    height: 4rem;
+ }
+ .registration>button{
+    padding: 1.2rem 1.6rem;
+    border-radius: 5rem;
+    font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 1.4rem;
+color: #F2ECE733;
+line-height: 1.8rem;
+letter-spacing: 0,01rem;
+text-transform: uppercase;
+margin-left: 10rem;
+
+ }
+ .right_side>img{
+    display: none;
+ }
+ .downloand{
+    width: 32rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+ }
+ .downloand>img{
+    width: 30rem;
+    height: 8.8rem;
+ }
+    
+}
+footer{
+    width: 100%;
+}
+.footer_con{
+    width: 100%;
+    height: 66.4rem;
+    background-image: url(./assets/img/png/footer.png);
+    background-repeat: no-repeat;
+    background-size: 100% ;
+    background-position: center;
+}
+ 
+  footer {
+  width: 100%;
+  padding: 4rem 0rem 0rem 0rem;
+ 
+}
+.footer_con {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  width: 100%;
+ 
+ 
+}
+.footer_icons {
+  display: flex;
+  gap: 1rem;
+
+  position: absolute;
+  left: 90rem;
+  top: 480rem;
+  margin-right: auto;
+  animation: bgFlash 2s infinite alternate;
+}
+
+.footer_icons > img {
+  animation: scaleImg 2s infinite alternate;
+  width: 10rem;
+  height: 10rem;
+}
+.icons>img{
+     width: 12rem;
+  height: 12rem;
+   animation: scaleImg 2s infinite alternate;
+}
+.icons{
+    gap: 2rem;
+     animation: bgFlash 2s infinite alternate;
+}
+@keyframes bgFlash {
+  from {
+    background: transparent;
+  }
+  to {
+  }
+}
+
+@keyframes scaleImg {
+  from {
+    transform: scale(0.5);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.foter_left > img {
+  position: absolute;
+  top: 495rem;
+  left: 5rem;
+  width: 35rem;
+  height: 40rem;
+  filter: drop-shadow(0 0.8rem 10rem #ddff53);
+}
+.footer_centr {
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  flex-direction: column;
+  gap: 3.8rem;
+  margin-top: 30rem;
+  margin-left: 50rem;
+}
+.footer_centr > p {
+  font-family: Avenir Next Cyr;
+  font-weight: 700;
+  font-style: Demi;
+  font-size: 2.4rem;
+  color: white;
+  line-height: 100%;
+  letter-spacing: 0.01rem;
+  text-transform: uppercase;
+}
+.footer_right {
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  flex-direction: column;
+  gap: 3.8rem;
+  margin-top: 30rem;
+  margin-right: 18rem;
+}
+.footer_right > p {
+  font-family: Avenir Next Cyr;
+  font-weight: 700;
+  font-style: Demi;
+  font-size: 2.4rem;
+  color: white;
+  line-height: 100%;
+  letter-spacing: 0.01rem;
+  text-transform: uppercase;
+}
+.footer_con > p {
+  font-family: Avenir Next Cyr;
+  font-weight: 750;
+  font-style: Bold;
+  font-size: 6.4rem;
+  color: #ddff53;
+  line-height: 100%;
+  letter-spacing: 0.01rem;
+  text-transform: uppercase;
+  position: absolute;
+  top: 530rem;
+  left: 49rem;
+}
+footer > p {
+  font-family: Avenir Next Cyr;
+  font-weight: 750;
+  font-style: Bold;
+  font-size: 12rem;
+  -webkit-text-stroke: 0.2rem yellow;
+  line-height: 14rem;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+  position: absolute;
+  top: 475rem;
+  left: 7rem;
+}
+@media only screen and (max-width: 320px ){
+    footer{
+    width: 32rem;
+  
+   margin-top: 4rem;
+   
+  }
+  .footer_con{
+    background-size: 50% 50% 50% 50%;
+    width: 30rem;
+    height: 42rem;
+   background-image: url(./assets/img/png/mediaFoter.png);
+  }
+  .footer_icons{
+    position: absolute;
+    top: 353rem;
+    left: 1rem;
+    gap: 1.2rem;
+
+
+  }
+  .icons>img{
+    width: 4rem;
+    height: 4rem;
+  }
+  .icons{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .foter_left>img{
+    position: absolute;
+    top: 345rem;
+    left: 13rem;
+    width: 19rem;
+    height: 19.9rem;
+    transform: scaleX(-1);
+    border-bottom-right-radius: 7rem;
+    border-bottom-left-radius: 10rem;
+  }
+  .footer_centr{
+    margin-left: 1rem;
+   margin-top: 22rem;
+   gap: 3rem;
+  }
+  .footer_centr>p{
+    font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.2rem;
+color: white;
+line-height: 1.2rem;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+
+}
+.footer_right>p{
+   font-family: Avenir Next Cyr;
+font-weight: 700;
+font-style: Demi;
+font-size: 1.2rem;
+color: white;
+line-height: 1.2rem;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+}
+.footer_right{
+  margin-left: 8rem;
+  margin-top: 22rem;
+  gap: 2rem;
+}
+footer>p{
+  position: absolute;
+  top: 340rem;
+  left: 1rem;
+  font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 4.8rem;
+width: 14rem;
+
+line-height: 5.2rem;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+-webkit-text-stroke: 0.2rem #ccc;
+
+}
+.footer_con>p{
+  position: absolute;
+  top: 382rem;
+  left: 0.5rem;
+  font-family: Avenir Next Cyr;
+font-weight: 750;
+font-style: Bold;
+font-size: 2rem;
+color:#DDFF53;
+line-height: 100%;
+letter-spacing: 0.01rem;
+text-transform: uppercase;
+
+}
+}
+ 
+
+ 
+
